@@ -1,0 +1,9 @@
+data/
+data_s*/
+results_s*/
+*.tsv.gz
+__pycache__/
+*.log
+figures*/
+*.docx
+*.pdf

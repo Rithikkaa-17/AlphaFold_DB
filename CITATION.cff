@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "AFDB-VP: confidence audit and conformal uncertainty for AlphaFold DB missense-variant prediction"
+authors:
+  - family-names: "S. J."
+    given-names: "Rithikkaa"
+  - family-names: "Sanil Kumar"
+    given-names: "Sreyas"
+  - family-names: "S. G."
+    given-names: "Rahul"
+  - family-names: "T. M."
+    given-names: "Amirthalakshmi"
+license: MIT
