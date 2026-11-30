@@ -1,6 +1,6 @@
 # AFDB-VP
 
-Code for the manuscript on auditing AlphaFold pLDDT as a shortcut in missense-variant pathogenicity prediction (leakage-safe stacked ensemble, protein-grouped validation, disjoint-calibration conformal prediction).
+Code for the manuscript **“AlphaFold Confidence as a Confounder in Structure-Based Missense Variant Pathogenicity Prediction: A Confidence-Audited, Conformal Evaluation”** (leakage-safe stacked ensemble, protein-grouped validation, pLDDT-matched confidence audit, disjoint-calibration conformal prediction).
 
 ## Reproduce
 ```
